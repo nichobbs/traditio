@@ -1,0 +1,27 @@
+{
+  "transmissionFidelity": {
+    "overall": {
+      "meanLevenshtein": 0.0011805555555555556,
+      "exactMatchRate": 0.99
+    },
+    "inSample": {
+      "meanLevenshtein": 0.0013888888888888887,
+      "exactMatchRate": 0.9875
+    },
+    "heldOut": {
+      "meanLevenshtein": 0.0010416666666666667,
+      "exactMatchRate": 0.9916666666666667
+    }
+  },
+  "compositionality": {
+    "pearsonCorrelation": 0.824981094218026
+  },
+  "compressibility": {
+    "compressionRatio": 0.0764367816091954
+  },
+  "lexiconStats": {
+    "uniqueFormCount": 40,
+    "meanFormLength": 8.7,
+    "characterBigramEntropy": 4.145632289919864
+  }
+}
