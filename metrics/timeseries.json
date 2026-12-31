@@ -2427,5 +2427,12 @@
     "transmissionFidelityOverall": 0,
     "compressionRatio": 0.07528735632183908,
     "uniqueForms": 40
+  },
+  {
+    "generation": 348,
+    "compositionality": 0.8218054093282524,
+    "transmissionFidelityOverall": 0.0011805555555555556,
+    "compressionRatio": 0.08218390804597701,
+    "uniqueForms": 42
   }
 ]
